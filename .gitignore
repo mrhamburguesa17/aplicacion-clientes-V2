@@ -1,0 +1,23 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-lock.yaml
+package-lock.json
+
+# Build/TS
+dist/
+.tmp/
+.cache/
+
+# Env y credenciales (aunque hoy no uses .env)
+.env
+.env.*
+*.pem
+*.key
+
+# Logs
+logs/
+*.log
+pm2.log
